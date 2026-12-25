@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 192px; height: 192px; overflow: hidden; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: #101012;
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+  }
+  .ring {
+    position: absolute; inset: 6px;
+    border: 2px solid rgba(227,168,87,0.35);
+    border-radius: 40px;
+  }
+  .mono {
+    color: #e3a857; font-size: 84px; font-weight: 700; letter-spacing: 1px;
+  }
+</style>
+</head>
+<body>
+  <div class="ring"></div>
+  <div class="mono">AF</div>
+</body>
+</html>
